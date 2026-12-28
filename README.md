@@ -51,6 +51,9 @@ Currently at **Nanocube Technologies**, building .NET and AI-powered solutions, 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekmed18-glitch&theme=github-dark&hide_border=true" alt="GitHub activity graph" width="100%" />
 </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vivekmed18-glitch&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ## Featured projects
 | Project | Stack | What it does |
