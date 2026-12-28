@@ -49,8 +49,7 @@ Currently at **Nanocube Technologies**, building .NET and AI-powered solutions, 
   <img src="https://raw.githubusercontent.com/vivekmed18-glitch/vivekmed18-glitch/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vivekmed18-glitch&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekmed18-glitch&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="165" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekmed18-glitch&theme=github-dark&hide_border=true" alt="GitHub activity graph" width="100%" />
 </p>
 
 ## Featured projects
