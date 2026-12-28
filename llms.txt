@@ -1,0 +1,24 @@
+# Vivek Kumar Medepalli
+
+> Senior .NET & AI Solutions Developer, Frankfort, KY. 10+ years building enterprise systems across tax, insurance, healthcare, and finance. Currently at Nanocube Technologies building .NET and AI-powered solutions, including production Python/FastAPI services with local LLM agent runtimes, Docker, and GitHub Actions CI/CD. Open to Senior .NET / Full Stack / AI Solutions roles.
+
+## Core stack
+- C# / ASP.NET Core / .NET Framework, Web API, Entity Framework
+- SQL Server (10 years), PostgreSQL, MySQL, Power BI
+- Microsoft Azure (5 years), Docker, GitHub Actions
+- Python / FastAPI, local LLM runtimes, Claude Code, Codex
+- JavaScript, Vue.js
+
+## Certifications
+- Microsoft PL-300 Power BI Data Analyst Associate, AZ-900 Azure Fundamentals, AI Skills Passport
+- Oracle Cloud AI Foundations, ServiceNow Certified System Administrator, CompTIA Security+
+- Anthropic Claude & AI Fluency series (20 certificates)
+
+## Links
+- [GitHub](https://github.com/vivekmed18-glitch)
+- [LinkedIn](https://www.linkedin.com/in/vivek-kumar-medepalli-66716b56)
+- [Portfolio](https://github.com/vivekmed18-glitch/portfolio)
+- [Agent-readable profile](https://github.com/vivekmed18-glitch/vivekmed18-glitch/blob/main/AGENTS.md)
+
+## Contact
+- Email: vivekmed18@gmail.com

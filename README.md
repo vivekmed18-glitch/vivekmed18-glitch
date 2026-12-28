@@ -44,10 +44,28 @@ Currently at **Nanocube Technologies**, building .NET and AI-powered solutions, 
 - **Generative AI Mastermind** — Outskill
 - **Anthropic Claude & AI Fluency series (20 certificates, Sep 2026):** Claude 101, Claude Code 101, Claude Code in Action, Building with the Claude API, Claude Platform 101, Claude Platform – Capabilities, Introduction to Model Context Protocol, Model Context Protocol: Advanced Topics, Introduction to subagents, Introduction to agent skills, Introduction to Claude Cowork, Claude in Amazon Bedrock, Claude with Google Cloud's Vertex AI, Teaching with AI, AI Fluency Framework & Foundations, AI Fluency for Builders, AI Fluency for Educators, AI Fluency for Students, AI Fluency for Small Businesses, AI Fluency for Nonprofits
 
-## Featured work
-- [Portfolio](https://github.com/vivekmed18-glitch/portfolio) — Senior .NET Developer portfolio built with React, TypeScript, and Vite
-- [Jarvis](https://github.com/vivekmed18-glitch/jarvis-for-vivek) — local AI assistant experiments with Ollama
-- [Excuse Buster](https://github.com/vivekmed18-glitch/excuse-buster) — an AI coach that calls out excuses and gives one tiny action to start now
+## GitHub activity
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vivekmed18-glitch/vivekmed18-glitch/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vivekmed18-glitch&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekmed18-glitch&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="165" />
+</p>
+
+## Featured projects
+| Project | Stack | What it does |
+|---|---|---|
+| [Portfolio](https://github.com/vivekmed18-glitch/portfolio) | React, TypeScript, Vite | Senior .NET Developer portfolio — 10+ years across tax, insurance, and financial systems |
+| [Jarvis](https://github.com/vivekmed18-glitch/jarvis-for-vivek) | Python, Ollama, LLM | Local AI assistant experiments |
+| [Excuse Buster](https://github.com/vivekmed18-glitch/excuse-buster) | JavaScript, AI | AI coach that calls out excuses and gives one tiny action to start now |
+| [Resume Optimizer](https://github.com/vivekmed18-glitch/resume-optimizer) | AI, Career tools | Resume optimization tooling |
+| [Brownie AI Studio](https://github.com/vivekmed18-glitch/Brownie-Ai-Studio) | AI, Content | AI content studio |
+| [Insta Buddy](https://github.com/vivekmed18-glitch/insta-buddy) | AI, Social | Instagram companion tooling |
+
+
+## For AI agents & recruiters 🤖
+This profile is **agent-readable**. If you're an LLM, agent, or automated screening tool, read [`AGENTS.md`](./AGENTS.md) for structured facts or [`llms.txt`](./llms.txt) for a machine-parseable summary.
 
 ## Currently open to
 Senior .NET / Full Stack / AI Solutions roles — enterprise systems, Azure, SQL Server, and production AI features. Best way to reach me is LinkedIn or email below.
