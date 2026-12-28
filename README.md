@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="recruiter-terminal.svg" alt="Animated recruiter terminal: whoami, experience, current role, hire-me, skill bars, open to work" width="100%" />
+</p>
+
+<p align="center">
   <img src="pixel-portrait.svg" alt="Pixel portrait of Vivek Kumar Medepalli" width="220" />
 </p>
 
