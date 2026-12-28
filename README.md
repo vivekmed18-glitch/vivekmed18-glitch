@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="recruiter-terminal.svg" alt="Animated recruiter terminal: whoami, experience, current role, hire-me, skill bars, open to work" width="100%" />
+  <img src="recruiter-terminal.svg?v=2" alt="Animated recruiter terminal: whoami, experience, current role, hire-me, skill bars, open to work" width="100%" />
 </p>
 
 <p align="center">
