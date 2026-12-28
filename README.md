@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Vivek Kumar Medepalli 👋
 
-<!--
-**vivekmed18-glitch/vivekmed18-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior .NET & AI Solutions Developer** based in Frankfort, KY, with **10+ years** building enterprise systems across tax, insurance, healthcare, and financial domains.
 
-Here are some ideas to get you started:
+Currently at **Nanocube Technologies**, building .NET and AI-powered solutions, including production Python/FastAPI services with local LLM agent runtimes, Docker, and GitHub Actions CI/CD.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+- **Backend:** C#, ASP.NET Core, .NET Framework, Web API, Entity Framework, WCF
+- **Frontend:** JavaScript, Vue.js, HTML, CSS, Bootstrap, jQuery
+- **Data:** SQL Server (10 years), PostgreSQL, MySQL, Power BI
+- **Cloud & DevOps:** Microsoft Azure, Docker, GitHub Actions
+- **AI:** Python, FastAPI, local LLM runtimes, AI coding tools (Claude Code, Codex)
+
+## Certifications
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Oracle Cloud AI Foundations
+- CompTIA Security+
+
+## Featured work
+- [Portfolio](https://github.com/vivekmed18-glitch/portfolio) — Senior .NET Developer portfolio built with React, TypeScript, and Vite
+- Jarvis — local AI assistant experiments with Ollama
+- Excuse Buster — an AI coach that calls out excuses and gives one tiny action to start now
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/vivek-kumar-medepalli-66716b56
+- Email: vivekmed18@gmail.com
