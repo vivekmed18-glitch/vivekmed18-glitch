@@ -12,6 +12,10 @@
 
 Currently at **Nanocube Technologies**, building .NET and AI-powered solutions, including production Python/FastAPI services with local LLM agent runtimes, Docker, and GitHub Actions CI/CD.
 
+<p align="center">
+  <img src="tech-stack.svg" alt="Tech stack: C#, ASP.NET Core, Azure, SQL Server, Python, FastAPI, JavaScript, Vue.js, PostgreSQL, Docker, Power BI, GitHub Actions" width="100%" />
+</p>
+
 ## What I work with
 - **Backend:** C#, ASP.NET Core, .NET Framework, Web API, Entity Framework, WCF
 - **Frontend:** JavaScript, Vue.js, HTML, CSS, Bootstrap, jQuery
@@ -20,9 +24,15 @@ Currently at **Nanocube Technologies**, building .NET and AI-powered solutions, 
 - **AI:** Python, FastAPI, local LLM runtimes, AI coding tools (Claude Code, Codex)
 
 ## Certifications
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- Oracle Cloud AI Foundations
-- CompTIA Security+
+- **Microsoft Certified: Power BI Data Analyst Associate (PL-300)** — Microsoft, Oct 2026
+- **Microsoft Certified: Azure Fundamentals (AZ-900)** — Microsoft
+- **AI Skills Passport** — Microsoft, Oct 2026
+- **AI Skills Fest 2026** — Microsoft, Jun 2026
+- **Oracle Cloud Infrastructure Certified AI Foundations Associate** — Oracle
+- **ServiceNow Certified System Administrator** — ServiceNow, Dec 2025
+- **CompTIA Security+** — CompTIA
+- **Generative AI Mastermind** — Outskill
+- **Anthropic Claude & AI Fluency series (20 certificates, Sep 2026):** Claude 101, Claude Code 101, Claude Code in Action, Building with the Claude API, Claude Platform 101, Claude Platform – Capabilities, Introduction to Model Context Protocol, Model Context Protocol: Advanced Topics, Introduction to subagents, Introduction to agent skills, Introduction to Claude Cowork, Claude in Amazon Bedrock, Claude with Google Cloud's Vertex AI, Teaching with AI, AI Fluency Framework & Foundations, AI Fluency for Builders, AI Fluency for Educators, AI Fluency for Students, AI Fluency for Small Businesses, AI Fluency for Nonprofits
 
 ## Featured work
 - [Portfolio](https://github.com/vivekmed18-glitch/portfolio) — Senior .NET Developer portfolio built with React, TypeScript, and Vite
