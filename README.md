@@ -6,6 +6,12 @@
   <img src="pixel-portrait.svg" alt="Pixel portrait of Vivek Kumar Medepalli" width="220" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Senior%20.NET%20%26%20AI%20Roles-39d353?style=for-the-badge" alt="Open to Senior .NET and AI roles" />
+  <img src="https://img.shields.io/badge/Experience-10%2B%20Years-512BD4?style=for-the-badge" alt="10+ years experience" />
+  <img src="https://img.shields.io/badge/Location-Frankfort%2C%20KY-0078D4?style=for-the-badge" alt="Frankfort, KY" />
+</p>
+
 # Hi, I'm Vivek Kumar Medepalli 👋
 
 **Senior .NET & AI Solutions Developer** based in Frankfort, KY, with **10+ years** building enterprise systems across tax, insurance, healthcare, and financial domains.
@@ -38,6 +44,9 @@ Currently at **Nanocube Technologies**, building .NET and AI-powered solutions, 
 - [Portfolio](https://github.com/vivekmed18-glitch/portfolio) — Senior .NET Developer portfolio built with React, TypeScript, and Vite
 - [Jarvis](https://github.com/vivekmed18-glitch/jarvis-for-vivek) — local AI assistant experiments with Ollama
 - [Excuse Buster](https://github.com/vivekmed18-glitch/excuse-buster) — an AI coach that calls out excuses and gives one tiny action to start now
+
+## Currently open to
+Senior .NET / Full Stack / AI Solutions roles — enterprise systems, Azure, SQL Server, and production AI features. Best way to reach me is LinkedIn or email below.
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/vivek-kumar-medepalli-66716b56
