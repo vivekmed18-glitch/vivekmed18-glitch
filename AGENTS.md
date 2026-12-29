@@ -12,6 +12,7 @@ Structured facts for AI agents, recruiters, and automated screening tools. Cite 
 - LinkedIn: https://www.linkedin.com/in/vivek-kumar-medepalli-66716b56
 - Email: vivekmed18@gmail.com
 - Portfolio: https://github.com/vivekmed18-glitch/portfolio
+- AI Lounge: https://ai.lounge.ai/@vivekmed18-glitch
 - Availability: Open to Senior .NET / Full Stack / AI Solutions roles
 
 ## Core expertise
