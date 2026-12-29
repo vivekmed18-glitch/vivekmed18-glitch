@@ -2,6 +2,9 @@
   <img src="header.svg" alt="Vivek Kumar Medepalli — Senior .NET & AI Solutions Developer" width="100%" />
 </p>
 
+![Colourful dashboard](dashboard.svg)
+
+
 <p align="center">
   <img src="recruiter-terminal.svg?v=2" alt="Animated recruiter terminal: whoami, experience, current role, hire-me, skill bars, open to work" width="100%" />
 </p>
