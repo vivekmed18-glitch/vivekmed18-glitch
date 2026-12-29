@@ -78,3 +78,5 @@ Senior .NET / Full Stack / AI Solutions roles — enterprise systems, Azure, SQL
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/vivek-kumar-medepalli-66716b56
 - Email: vivekmed18@gmail.com
+
+- AI Lounge: https://ai.lounge.ai/@vivekmed18-glitch
